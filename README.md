@@ -2,6 +2,6 @@
 
 Finished videos wait here briefly so the posting tool can download them.
 
-- Each video is attached to a GitHub release, not committed, so the repository stays small.
-- Once the post is confirmed live, the release and its video are deleted.
+- Each video is committed, then removed as soon as the posting tool has copied it (within minutes).
+- Removed files stay in Git history, which only ever holds videos that were about to be public.
 - Only finished, about-to-be-published videos ever go here. Scripts, research, records and drafts stay in the private repository.
